@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Tic-Tac-Toe",
+  "description": "A modern, neon-styled Tic-Tac-Toe game where you play against Google's Gemini AI.",
+  "requestFramePermissions": []
+}
